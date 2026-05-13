@@ -1,6 +1,6 @@
 {
   "name": "TelecommandeTV",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "android": "react-native run-android",
@@ -12,8 +12,12 @@
   "dependencies": {
     "react": "19.2.3",
     "react-native": "0.85.3",
-    "@react-native/new-app-screen": "0.85.3",
-    "react-native-safe-area-context": "^5.5.2"
+    "react-native-safe-area-context": "^5.5.2",
+    "@react-navigation/native": "^7.1.9",
+    "@react-navigation/native-stack": "^7.3.4",
+    "react-native-screens": "^4.5.0",
+    "zustand": "^5.0.5",
+    "@react-native-async-storage/async-storage": "^2.1.2"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
